@@ -1,0 +1,23 @@
+======================================================================
+#APRENDIENDO DJANGO
+
+comando para correr en un espercifico puerto
+ python manage.py runserver 3000
+
+======================================================================
+
+#CREAR APLICACIONES
+ que absicamente las aplicaciones son componenetes basicamente secciones de toda nuestra aplicasion
+ el comnaod que se usa es:
+ python manage.py startapp nombre_de_la_aplicacion
+
+ - los elementos que cree, se modifica el arhcivo views y se mandan a llamar en el documento original urls.py
+ para que se puedan ver en el navegador
+
+ * Algo a tener en cuenta es que si app, tiene diversas urls, para no sobresaturar el archivo urls proincipal, tenemos que crear un archivo urls.py en la carpeta de la app
+ y en el archivo urls.py de la app, se importa el archivo urls.py de la app 
+
+======================================================================
+
+#MODELOS EPRSONALIZADOS DE BD
+Estos modelos los crearemos dentro del documento llamado models.py 
