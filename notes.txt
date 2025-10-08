@@ -1,6 +1,11 @@
 ======================================================================
 #APRENDIENDO DJANGO
 
+Siempre que slaga y vuelva a entrar, para comenzar a trabajar, necesito iniciar el entorno virtual
+con el comando:
+
+source venv/bin/activate
+
 comando para correr en un espercifico puerto
  python manage.py runserver 3000
 
@@ -21,3 +26,17 @@ comando para correr en un espercifico puerto
 
 #MODELOS EPRSONALIZADOS DE BD
 Estos modelos los crearemos dentro del documento llamado models.py 
+
+======================================================================
+
+Haremos uso de la consola para crear tablas y modelos 
+con el comando:
+python manage.py shell
+
+Para eztraer de nuestra base de datos de una clase todos los objetso que tengamos lo hacemos con el comando:
+NombreDeLaClase.objects.all()
+
+si queremos extraer solo un objeto, lo hacemos con el comando:
+NombreDeLaClase.objects.get(id=1)
+
+Aunque tambien cse puede con el nombre del atributo 

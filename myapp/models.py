@@ -10,7 +10,7 @@ class Project(models.Model):
 #Creamos una nueva tabla y le agregamos atributos pero ademas
 #añadimos la relaicon con la clave foranea, haciendo relacion con la tabla Project
 class Task(models.Model):
-    name = models.CharField(max_length=200)
+    title = models.CharField(max_length=200)
     description = models.TextField()
     project = models.ForeignKey(Project, on_delete=models.CASCADE)
     
